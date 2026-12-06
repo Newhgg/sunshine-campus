@@ -3,7 +3,6 @@
 > 刚健笃实，辉光日新。
 > 一个把「3D 校园漫游 + 本地大模型 AI 助手 + 班级事务」缝在一起的校园智能体练手项目。
 
-[![CI](https://github.com/Newhgg/sunshine-campus/actions/workflows/ci.yml/badge.svg)](https://github.com/Newhgg/sunshine-campus/actions/workflows/ci.yml)
 ![Next.js](https://img.shields.io/badge/Next.js-14-000)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6)
 ![License](https://img.shields.io/badge/license-MIT-green)
