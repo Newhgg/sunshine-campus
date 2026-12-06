@@ -5,7 +5,6 @@
 import type { AgentEvent, AgentRunResult } from './types'
 import { runToolLoop } from './scheduler'
 import { AGENT_TOOLS, findTool } from './tools'
-import { buildNowContext } from './context-builder'
 import { ANSWER_STRUCTURE, ANSWER_RULES, AGENT_CLOSING } from './answer-spec'
 
 const OLLAMA_BASE = process.env.OLLAMA_BASE_URL || 'http://127.0.0.1:11434'

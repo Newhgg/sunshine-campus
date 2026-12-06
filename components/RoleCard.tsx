@@ -5,7 +5,7 @@
 import Link from 'next/link'
 import { ArrowRight, Check, LogIn, Sparkles, Target } from 'lucide-react'
 import { useAuth } from '@/components/AuthProvider'
-import { getRole, matchRole } from '@/lib/user-profile'
+import { matchRole } from '@/lib/user-profile'
 
 export default function RoleCard() {
   const { user, role, setOpen } = useAuth()

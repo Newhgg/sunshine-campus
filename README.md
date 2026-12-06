@@ -100,6 +100,7 @@ location /campus/ {
 ```
 
 生产模式建议 `npm run build && npm start`，并给进程配一个开机自启（launchd / systemd / pm2）。
+本仓库参考部署：Next 生产构建 → Caddy 子路径反代（**保留前缀不剥**），配合 launchd 开机自启。
 
 ## 目录结构
 

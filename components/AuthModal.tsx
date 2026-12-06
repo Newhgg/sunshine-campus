@@ -14,17 +14,14 @@ import {
   getRole,
   IDENTITIES,
   matchRole,
-  ROLES,
   type Identity,
   type UserProfile,
 } from '@/lib/user-profile'
 import {
-  clearSession,
   getSessionProfile,
   listAccounts,
   loginUser,
   registerUser,
-  updateProfile,
 } from '@/lib/auth-store'
 import { useAuth } from '@/components/AuthProvider'
 

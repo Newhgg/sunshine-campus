@@ -6,7 +6,6 @@ import dynamic from 'next/dynamic'
 import { BUILDINGS } from '@/lib/campus-config'
 import { BUILDING_STORY, SCHOOL, TIMELINE } from '@/lib/school-config'
 import RoleCard from '@/components/RoleCard'
-import { useAuth } from '@/components/AuthProvider'
 
 const CampusMap = dynamic(() => import('@/components/campus/CampusMap'), { ssr: false })
 
@@ -18,7 +17,6 @@ const BUILDING_LINE: Record<string, string> = {
 }
 
 export default function Home() {
-  const { user } = useAuth()
   return (
     <main className="mx-auto max-w-6xl px-4 py-6 sm:py-8">
       {/* 晨光 3D 校园：日间场景 + 校训石 */}

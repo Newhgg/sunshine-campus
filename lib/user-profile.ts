@@ -155,7 +155,6 @@ export function matchRole(p: Partial<UserProfile>): { roleId: string; scores: Re
 
   const strengths = normalizeSubjects(p.strengths ?? [])
   const weaknesses = normalizeSubjects(p.weaknesses ?? [])
-  const interests = normalizeSubjects(p.interests ?? [])
   const goal = String(p.goal ?? '')
 
   // ① 班委身份 → 掌舵人

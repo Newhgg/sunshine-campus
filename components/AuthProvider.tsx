@@ -28,13 +28,11 @@ const Ctx = createContext<AuthCtx | null>(null)
 export function AuthProvider({ children }: { children: React.ReactNode }) {
   const [user, setUser] = useState<UserProfile | null>(null)
   const [open, setOpen] = useState(false)
-  const [ready, setReady] = useState(false)
 
   // 首次挂载读一次会话
   useEffect(() => {
     const p = getSessionProfile()
     setUser(p)
-    setReady(true)
     // 首次访问（没登录过、也没跳过引导）→ 自动弹出注册弹窗
     if (!p && !localStorage.getItem(SKIP_TOUR_KEY)) {
       const t = setTimeout(() => setOpen(true), 900)
