@@ -1,0 +1,153 @@
+{
+  "forms": [
+    {
+      "id": "form-1791732395147",
+      "createdAt": "2026-10-11T15:26:35.147Z",
+      "title": "教材征订确认",
+      "description": "统计教材购买意向",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "是否订购",
+          "type": "radio",
+          "required": true,
+          "options": [
+            "订购",
+            "不订"
+          ]
+        },
+        {
+          "id": "f2",
+          "label": "数量",
+          "type": "number",
+          "required": false
+        }
+      ],
+      "deadline": "2026-10-20T23:59:00+08:00",
+      "createdBy": "班长"
+    },
+    {
+      "id": "form-20261011-01",
+      "title": "运动会方阵报名确认",
+      "description": "运动会开幕式方阵，请确认是否参加（截止周三前）",
+      "deadline": "2026-10-14T23:59:00+08:00",
+      "createdBy": "班长",
+      "createdAt": "2026-10-11T10:00:00+08:00",
+      "fields": [
+        {
+          "id": "join",
+          "label": "是否参加方阵",
+          "type": "radio",
+          "required": true,
+          "options": [
+            "参加",
+            "不参加"
+          ]
+        },
+        {
+          "id": "shoes",
+          "label": "是否统一穿白色运动鞋",
+          "type": "radio",
+          "required": true,
+          "options": [
+            "是",
+            "否"
+          ]
+        },
+        {
+          "id": "note",
+          "label": "备注（身体状况/请假原因等）",
+          "type": "textarea",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "form-20261011-02",
+      "title": "下周班会时间投票",
+      "description": "选一个大家都方便的时间开班会",
+      "deadline": "2026-10-13T12:00:00+08:00",
+      "createdBy": "班长",
+      "createdAt": "2026-10-11T11:00:00+08:00",
+      "fields": [
+        {
+          "id": "time",
+          "label": "可选时间",
+          "type": "select",
+          "required": true,
+          "options": [
+            "周一晚 21:00",
+            "周二晚 21:00",
+            "周三晚 21:00"
+          ]
+        }
+      ]
+    }
+  ],
+  "submissions": [
+    {
+      "formId": "form-20261011-01",
+      "userId": "同学B",
+      "data": {
+        "join": "不参加",
+        "shoes": "否",
+        "note": "膝盖旧伤"
+      },
+      "submittedAt": "2026-10-11T16:05:00+08:00"
+    },
+    {
+      "formId": "form-20261011-01",
+      "userId": "同学C",
+      "data": {
+        "join": "参加",
+        "shoes": "是",
+        "note": ""
+      },
+      "submittedAt": "2026-10-11T15:26:35.146Z"
+    },
+    {
+      "formId": "form-1791732395147",
+      "userId": "同学B",
+      "data": {
+        "f1": "订购",
+        "f2": "11111"
+      },
+      "submittedAt": "2026-10-13T05:30:56.082Z"
+    },
+    {
+      "formId": "form-20261011-02",
+      "userId": "同学B",
+      "data": {
+        "time": "周一晚 21:00"
+      },
+      "submittedAt": "2026-10-13T05:31:08.957Z"
+    },
+    {
+      "formId": "form-1791732395147",
+      "userId": "同学A",
+      "data": {
+        "f1": "订购",
+        "f2": "22222"
+      },
+      "submittedAt": "2026-10-19T04:52:05.344Z"
+    },
+    {
+      "formId": "form-20261011-01",
+      "userId": "同学A",
+      "data": {
+        "join": "不参加",
+        "shoes": "否",
+        "note": ""
+      },
+      "submittedAt": "2026-10-30T11:48:34.461Z"
+    },
+    {
+      "formId": "form-20261011-02",
+      "userId": "同学A",
+      "data": {
+        "time": "周一晚 21:00"
+      },
+      "submittedAt": "2026-10-30T11:48:38.355Z"
+    }
+  ]
+}

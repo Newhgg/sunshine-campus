@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="112" fill="#f7f3ea"/>
+  <!-- 晨光：一轮升起的太阳 -->
+  <circle cx="256" cy="196" r="96" fill="#f6b45d" opacity="0.22"/>
+  <circle cx="256" cy="196" r="62" fill="#f2a03d"/>
+  <!-- 三栋楼：博学楼 / 笃行楼 / 辉光苑 -->
+  <rect x="88" y="268" width="96" height="148" rx="10" fill="#e07a33"/>
+  <rect x="208" y="188" width="96" height="228" rx="10" fill="#2f6f6a"/>
+  <rect x="328" y="236" width="96" height="180" rx="10" fill="#d9a441"/>
+  <!-- 窗户点 -->
+  <g fill="#f7f3ea" opacity="0.9">
+    <circle cx="112" cy="300" r="7"/><circle cx="160" cy="300" r="7"/>
+    <circle cx="112" cy="344" r="7"/><circle cx="160" cy="344" r="7"/>
+    <circle cx="232" cy="228" r="7"/><circle cx="280" cy="228" r="7"/>
+    <circle cx="232" cy="272" r="7"/><circle cx="280" cy="272" r="7"/>
+    <circle cx="232" cy="316" r="7"/><circle cx="280" cy="316" r="7"/>
+    <circle cx="352" cy="272" r="7"/><circle cx="400" cy="272" r="7"/>
+    <circle cx="352" cy="316" r="7"/><circle cx="400" cy="316" r="7"/>
+  </g>
+  <!-- 地平线 -->
+  <rect x="72" y="416" width="368" height="6" rx="3" fill="#d8cbb2"/>
+</svg>

@@ -1,0 +1,20 @@
+{
+  "name": "阳光学苑·三栋楼",
+  "short_name": "阳光学苑",
+  "description": "阳光学院校训主题 3D 校园：博学楼 / 笃行楼 / 辉光苑，附校史馆。个人本地练习版。",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7f3ea",
+  "theme_color": "#f7f3ea",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

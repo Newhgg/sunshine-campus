@@ -1,0 +1,189 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: var(--font-geist-sans), -apple-system, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  /* 晨光 UI 氛围底：暖白纸感 + 校训橙的微光，呼应日间 3D 校园 */
+  background:
+    radial-gradient(120% 80% at 50% -10%, rgba(242, 160, 61, 0.16), transparent 55%),
+    radial-gradient(90% 70% at 100% 0%, rgba(47, 111, 106, 0.08), transparent 50%),
+    #f7f3ea;
+  background-attachment: fixed;
+}
+
+/* 3D 画布聚焦时去掉默认描边 */
+canvas {
+  outline: none;
+}
+
+/* webui 升级：自定义滚动条（暗色玻璃拟态一致） */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(160, 140, 110, 0.28);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(160, 140, 110, 0.5);
+}
+* {
+  scrollbar-color: rgba(160, 140, 110, 0.28) transparent;
+  scrollbar-width: thin;
+}
+
+/* 文字选中高亮色（与校训橙一致） */
+::selection {
+  background: rgba(242, 160, 61, 0.28);
+  color: #4a2a08;
+}
+
+/* 平滑滚动 + 去除移动端点击高亮灰斑 */
+html {
+  scroll-behavior: smooth;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* 键盘聚焦环（无障碍 + 答辩可讲可访问性）：仅键盘聚焦显示，不干扰鼠标 */
+:focus-visible {
+  outline: 2px solid rgba(217, 138, 50, 0.65);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* 进楼过场进度条：0.9s 从 4% 拉满（与 CampusMap 跳转延时对齐） */
+@keyframes enter-bar {
+  from {
+    transform: scaleX(0.04);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+.enter-bar {
+  animation: enter-bar 0.9s ease-in-out forwards;
+  transform-origin: left;
+}
+
+/* 进楼过场整体淡入 */
+@keyframes enter-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.enter-fade {
+  animation: enter-fade 0.4s ease-out forwards;
+}
+
+/* 锚点深链（3D 室内家具点击 → 楼层页对应模块）：避开吸顶 AppBar 高度 */
+[id] {
+  scroll-margin-top: 60px;
+}
+
+/* ===== 明亮学院风（楼栋内页作用域 .campus-light）：把暗色玻璃拟态的硬编码类在浅色画布上翻转；首页 / 3D 校园不受影响 ===== */
+.campus-light {
+  color: #1e293b;
+}
+.campus-light .bg-slate-950\/60,
+.campus-light .bg-slate-950\/40,
+.campus-light .bg-slate-900\/60,
+.campus-light .bg-slate-900\/50,
+.campus-light .bg-slate-900\/40,
+.campus-light .bg-slate-900 {
+  background-color: #ffffff;
+}
+.campus-light .bg-slate-950 {
+  background-color: #f8fafc;
+}
+.campus-light .bg-slate-800\/60,
+.campus-light .bg-slate-800\/50,
+.campus-light .bg-slate-800\/40,
+.campus-light .bg-slate-800 {
+  background-color: #f1f5f9;
+}
+.campus-light .bg-white\/5,
+.campus-light .bg-white\/10 {
+  background-color: #f8fafc;
+}
+.campus-light .border-white\/10,
+.campus-light .border-white\/15,
+.campus-light .border-white\/20 {
+  border-color: #e2e8f0;
+}
+.campus-light .ring-white\/10,
+.campus-light .ring-white\/20 {
+  --tw-ring-color: #e2e8f0;
+}
+.campus-light .divide-white\/10 > :not([hidden]) ~ :not([hidden]) {
+  border-color: #e2e8f0;
+}
+.campus-light .text-slate-100 {
+  color: #0f172a;
+}
+.campus-light .text-slate-200 {
+  color: #1e293b;
+}
+.campus-light .text-slate-300 {
+  color: #475569;
+}
+.campus-light .text-slate-400 {
+  color: #64748b;
+}
+.campus-light .text-white {
+  color: #0f172a;
+}
+.campus-light .text-slate-500 { color: #475569; }
+.campus-light .text-slate-600 { color: #475569; }
+.campus-light .text-cyan-100 { color: #164e63; }
+.campus-light .text-cyan-200 { color: #155e75; }
+.campus-light .text-cyan-300 { color: #0e7490; }
+.campus-light .text-red-300 { color: #b91c1c; }
+.campus-light .text-amber-300 { color: #92400e; }
+.campus-light .text-indigo-300 { color: #3730a3; }
+.campus-light .text-indigo-400 { color: #4338ca; }
+.campus-light .text-emerald-300 { color: #047857; }
+.campus-light .text-violet-300 { color: #6d28d9; }
+.campus-light .text-sky-300 { color: #0369a1; }
+.campus-light .text-blue-300 { color: #1d4ed8; }
+.campus-light .text-amber-400 { color: #b45309; }
+.campus-light .text-rose-300 { color: #be123c; }
+.campus-light .text-yellow-300 { color: #a16207; }
+.campus-light .text-green-300 { color: #15803d; }
+.campus-light .text-orange-300 { color: #c2410c; }
+.campus-light .bg-slate-700\/60 { background-color: #cbd5e1; }
+.campus-light .bg-red-500\/15 { background-color: #fee2e2; }
+.campus-light .bg-amber-500\/15 { background-color: #fef3c7; }
+.campus-light .bg-cyan-500\/5 { background-color: #ecfeff; }
+.campus-light .bg-cyan-500\/10 { background-color: #cffafe; }
+.campus-light .bg-cyan-500\/90 { background-color: #06b6d4; }
+.campus-light .border-cyan-400\/20 { border-color: #67e8f9; }
+.campus-light .hover\:bg-white\/10:hover {
+  background-color: #f1f5f9;
+}
+.campus-light .hover\:bg-white\/5:hover {
+  background-color: #f8fafc;
+}
+/* 浅色底上 300 号强调字会洗白 → 翻成 700 号深强调 */
+.campus-light .text-amber-300 { color: #b45309; }
+.campus-light .text-yellow-300 { color: #a16207; }
+.campus-light .text-cyan-300 { color: #0e7490; }
+.campus-light .text-emerald-300 { color: #047857; }
+.campus-light .text-green-300 { color: #15803d; }
+.campus-light .text-sky-300 { color: #0369a1; }
+.campus-light .text-blue-300 { color: #1d4ed8; }
+.campus-light .text-orange-300 { color: #c2410c; }
+.campus-light .text-rose-300 { color: #be123c; }
+
+/* 中文宋体标题：校训、校史、楼名用衬线字，和正文的黑体拉开气质 */
+.font-serif {
+  font-family: "Songti SC", "STSong", "Noto Serif SC", "Source Han Serif SC", "SimSun", serif;
+}
